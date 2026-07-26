@@ -1,4 +1,4 @@
-# Advanced Robotics Kitchen Timer (Sensor-Integrated)
+# Advanced Robotic Kitchen Timer (Sensor-Integrated)
 
 An Arduino-based Robotic kitchen timer bot featuring tactile pre-set intervals and integrated ultrasonic sensor capabilities for real-time proximity detection.
 
